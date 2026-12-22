@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+  <rect width="800" height="500" fill="#f0762c"/>
+  <path d="M400 300v240" stroke="#3f0d1a" stroke-width="14" stroke-linecap="round"/>
+  <g fill="#7d1a33" stroke="#f0762c" stroke-width="6" stroke-linecap="round">
+    <g><path d="M400 40c100 62 122 158 0 240-122-82-100-178 0-240z"/><path fill="none" d="M400 90v190M400 160l42-28M400 160l-42-28M400 212l54-34M400 212l-54-34"/></g>
+    <g transform="rotate(98 400 300)"><path d="M400 40c100 62 122 158 0 240-122-82-100-178 0-240z"/><path fill="none" d="M400 90v190M400 160l42-28M400 160l-42-28M400 212l54-34M400 212l-54-34"/></g>
+    <g transform="rotate(-98 400 300)"><path d="M400 40c100 62 122 158 0 240-122-82-100-178 0-240z"/><path fill="none" d="M400 90v190M400 160l42-28M400 160l-42-28M400 212l54-34M400 212l-54-34"/></g>
+  </g>
+</svg>
